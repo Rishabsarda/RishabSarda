@@ -11,7 +11,7 @@ I build practical web applications, design multi-role system architectures, and 
 * **Languages:** C++, Python, JavaScript (ES6+), HTML5, CSS3, SQL
 * **Web Development:** AngularJS, Streamlit, PHP, RESTful APIs
 * **Data & Analytics:** Exploratory Data Analysis (EDA), Power BI
-* **Developer Tools:** Git, GitHub, Docker, MySQL, VS Code
+* **Developer Tools:** Git, GitHub, MySQL, VS Code
 
 ---
 
@@ -22,11 +22,4 @@ I build practical web applications, design multi-role system architectures, and 
 
 ---
 
-### 📊 GitHub Stats
-
-![Rishab's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rishabsarda&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabsarda&layout=compact&theme=dark)
-
----
-
-📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/rishab-sarda/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BnN95oG%2FeQVqLfpeD3h4zfg%3D%3D) | [Email](mailto:rishabsarda2805@gmail.com)
+📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/rishab-sarda) | [Email](mailto:rishabsarda2805@gmail.com)
