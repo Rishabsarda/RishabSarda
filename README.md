@@ -22,4 +22,4 @@ I build practical web applications, design multi-role system architectures, and 
 
 ---
 
-📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/rishab-sarda) | [Email](mailto:rishabsarda2805@gmail.com)
+📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/rishabsarda28) | [Email](mailto:rishabsarda2805@gmail.com)
