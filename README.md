@@ -4,7 +4,7 @@
 
 <table border="0">
   <tr>
-    <td width="70%">
+    <td width="65%">
       🌱 Passionate about Web Development, Data Analytics, and Algorithmic Problem Solving in C++. Enjoy building functional web portals, multi-role systems, and data-driven solutions that solve real-world challenges. | Project Strategist | Team Player |
       <br/><br/>
       <a href="mailto:your.email@example.com">
@@ -19,8 +19,8 @@
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
       </a>
     </td>
-    <td width="30%" align="center">
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExODlhMzQ2YmVkMzE4NjNmODk4OGIzNzU2NzFjYjRmOWQ4M2VkOTZlZiZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/L1R1tvI9svvAQQyVY9/giphy.gif" width="180px" alt="Coding GIF" />
+    <td width="35%" align="center">
+      <img src="https://cdn.dribbble.com/users/1059534/screenshots/8661301/media/e259b66d86a4ff5e913a48e71c99831c.gif" width="220px" alt="Unique Coding GIF" />
     </td>
   </tr>
 </table>
@@ -33,50 +33,45 @@
 
 <table align="center" border="0">
   <tr>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="55" height="55" alt="Python"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/><br/>
       <sub><b>Python</b></sub>
     </td>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="55" height="55" alt="C++"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/><br/>
       <sub><b>C++</b></sub>
     </td>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="55" height="55" alt="JS"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JS"/><br/>
       <sub><b>JavaScript</b></sub>
     </td>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="55" height="55" alt="HTML5"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/><br/>
       <sub><b>HTML5</b></sub>
     </td>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="55" height="55" alt="CSS3"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/><br/>
       <sub><b>CSS3</b></sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" width="55" height="55" alt="AngularJS"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" width="45" height="45" alt="AngularJS"/><br/>
       <sub><b>AngularJS</b></sub>
     </td>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="55" height="55" alt="PHP"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="45" height="45" alt="PHP"/><br/>
       <sub><b>PHP</b></sub>
     </td>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/><br/>
       <sub><b>MySQL</b></sub>
     </td>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="55" height="55" alt="Docker"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" height="45" alt="Docker"/><br/>
       <sub><b>Docker</b></sub>
     </td>
-    <td align="center" width="100" height="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="55" height="55" alt="Git"/><br/>
+    <td align="center" width="80">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/><br/>
       <sub><b>Git</b></sub>
     </td>
   </tr>
 </table>
-
-<hr/>
-
