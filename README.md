@@ -7,7 +7,7 @@
     <td width="70%">
       🌱 Passionate about Web Development, Data Analytics, and Algorithmic Problem Solving in C++. Enjoy building functional web portals, multi-role systems, and data-driven solutions that solve real-world challenges. | Project Strategist | Team Player |
       <br/><br/>
-      <a href="mailto:rishabsarda2805@gmail.com">
+      <a href="mailto:your.email@example.com">
         <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
       </a>
       &nbsp;
@@ -84,10 +84,3 @@
 
 * **[Resume सेतु (Resume Roaster)](https://github.com/Rishabsarda/resume-roaster)** — An interactive web app comparing technical resumes against job descriptions to highlight alignment gaps and optimization tips.
 * **[E-Ration Service Portal](https://github.com/Rishabsarda/erationservice_portal)** — A web platform optimizing public ration distribution with real-time stock tracking and queue management.
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rishabsarda&show_icons=true&theme=dark" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishabsarda&layout=compact&theme=dark" alt="Top Languages" width="48%" />
-</p>
