@@ -20,7 +20,7 @@
       </a>
     </td>
     <td width="35%" align="center">
-      <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="200" alt="Developer Coding GIF" />
+      <img src="http://googleusercontent.com/image_collection/image_retrieval/13523570238853787321_0" width="220" alt="Coding GIF" />
     </td>
   </tr>
 </table>
