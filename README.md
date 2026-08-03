@@ -15,12 +15,12 @@
         <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
       </a>
       &nbsp;
-      <a href="https://github.com/Rishabsarda">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      <a href="https://instagram.com/rishabsarda_2805">
+        <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
       </a>
     </td>
     <td width="35%" align="center">
-      <img src="https://cdn.dribbble.com/users/1059534/screenshots/8661301/media/e259b66d86a4ff5e913a48e71c99831c.gif" width="220px" alt="Unique Coding GIF" />
+      <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="200" alt="Developer Coding GIF" />
     </td>
   </tr>
 </table>
