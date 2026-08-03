@@ -20,7 +20,7 @@
       </a>
     </td>
     <td width="35%" align="center">
-      <img src="http://googleusercontent.com/image_collection/image_retrieval/13523570238853787321_0" width="220" alt="Coding GIF" />
+      <img src="https://media.giphy.com/media/L1R1tvI9svvAQQyVY9/giphy.gif" width="220" alt="Coding GIF" />
     </td>
   </tr>
 </table>
