@@ -80,7 +80,3 @@
 
 <hr/>
 
-## 🛠️ Featured Projects
-
-* **[Resume सेतु (Resume Roaster)](https://github.com/Rishabsarda/resume-roaster)** — An interactive web app comparing technical resumes against job descriptions to highlight alignment gaps and optimization tips.
-* **[E-Ration Service Portal](https://github.com/Rishabsarda/erationservice_portal)** — A web platform optimizing public ration distribution with real-time stock tracking and queue management.
