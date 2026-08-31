@@ -7,7 +7,7 @@
     <td width="65%">
       🌱 Passionate about Web Development, Data Analytics, and Algorithmic Problem Solving in C++. Enjoy building functional web portals, multi-role systems, and data-driven solutions that solve real-world challenges. | Project Strategist | Team Player |
       <br/><br/>
-      <a href="mailto:your.email@example.com">
+      <a href="mailto:Rishabsarda2805@gmail.com">
         <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
       </a>
       &nbsp;
